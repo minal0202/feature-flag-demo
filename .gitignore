@@ -1,0 +1,33 @@
+# Node dependencies
+node_modules/
+client/feature-flags/node_modules/
+server/node_modules/
+
+# React build output
+client/feature-flags/build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code workspace settings
+.vscode/
+
+# Temporary files
+*.log
+*.tmp
+*.temp
+
+# Ignore Mac and Windows hidden files
+.DS_Store
+Icon?
+
+# Ignore editor swap files
+*~
+*.swp
+*.swo
